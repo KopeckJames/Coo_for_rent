@@ -24,8 +24,10 @@ export interface ContactFormData {
 
 export interface HeroContent {
   title: string;
+  tagline?: string;
   subtitle: string;
   ctaText: string;
+  imageUrl?: string;
 }
 
 export interface AboutContent {

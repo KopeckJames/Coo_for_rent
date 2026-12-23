@@ -11,8 +11,10 @@ import {
 // Hero Section Content
 export const heroContent: HeroContent = {
   title: 'COOforRent',
+  tagline: 'Fractional COO',
   subtitle: 'You built something great — now it\'s breaking under its own weight.',
   ctaText: 'Get Started',
+  imageUrl: '/sonny_headshot.jpg',
 };
 
 // Navigation Links

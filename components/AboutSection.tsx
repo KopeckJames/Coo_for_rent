@@ -49,14 +49,14 @@ export default function AboutSection({
         </motion.div>
 
         <div className="grid grid-cols-1 tablet:grid-cols-2 gap-3 tablet:gap-12 desktop:gap-16 items-start">
-          {imageUrl && (
-            <motion.div
-              className="space-y-3 tablet:space-y-6"
-              variants={getAccessibleVariants(fadeIn)}
-              initial="initial"
-              animate={isInView ? 'animate' : 'initial'}
-              transition={getAccessibleTransition(getDelayedTransition(0.2))}
-            >
+          <motion.div
+            className="space-y-3 tablet:space-y-6"
+            variants={getAccessibleVariants(fadeIn)}
+            initial="initial"
+            animate={isInView ? 'animate' : 'initial'}
+            transition={getAccessibleTransition(getDelayedTransition(0.2))}
+          >
+            {imageUrl && (
               <div className="relative w-full max-w-md mx-auto aspect-square">
                 <Image
                   src={imageUrl}
@@ -65,18 +65,17 @@ export default function AboutSection({
                   sizes={imageSizePresets.aboutImage}
                   className="object-cover shadow-2xl"
                   quality={imageQualityPresets.high}
-                  priority
                 />
               </div>
-              
-              {/* Intro Card under photo */}
-              <div className="bg-neutral-gray100 p-4 tablet:p-8 shadow-lg border border-neutral-gray200 max-w-md mx-auto">
-                <p className="text-sm mobile:text-base tablet:text-lg leading-relaxed text-neutral-gray800">
-                  {content[0]}
-                </p>
-              </div>
-            </motion.div>
-          )}
+            )}
+
+            {/* Intro Card */}
+            <div className="bg-neutral-gray100 p-4 tablet:p-8 shadow-lg border border-neutral-gray200 max-w-md mx-auto">
+              <p className="text-sm mobile:text-base tablet:text-lg leading-relaxed text-neutral-gray800">
+                {content[0]}
+              </p>
+            </div>
+          </motion.div>
 
           <motion.div
             className="space-y-3 tablet:space-y-6 scale-[0.90]"
