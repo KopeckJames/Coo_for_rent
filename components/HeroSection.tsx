@@ -34,7 +34,7 @@ export default function HeroSection({
     <section
       id="hero"
       aria-label="Hero section"
-      className="min-h-screen bg-primary-white text-primary-black flex items-center justify-center px-3 sm:px-6 lg:px-8 py-4"
+      className={`bg-primary-white text-primary-black flex items-center justify-center px-3 sm:px-6 lg:px-8 ${imageUrl ? 'pt-20 pb-6 tablet:pt-28 tablet:pb-10' : 'min-h-screen py-4'}`}
     >
       <div className={`mx-auto w-full ${imageUrl ? 'max-w-6xl grid grid-cols-1 tablet:grid-cols-2 gap-4 tablet:gap-12 items-center' : 'max-w-4xl'}`}>
         {imageUrl && (
