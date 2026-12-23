@@ -48,7 +48,7 @@ export default function AboutSection({
           </h2>
         </motion.div>
 
-        <div className="grid grid-cols-1 tablet:grid-cols-2 gap-3 tablet:gap-12 desktop:gap-16 items-start">
+        <div className={imageUrl ? 'grid grid-cols-1 tablet:grid-cols-2 gap-3 tablet:gap-12 desktop:gap-16 items-start' : 'max-w-4xl mx-auto space-y-3 tablet:space-y-6'}>
           <motion.div
             className="space-y-3 tablet:space-y-6"
             variants={getAccessibleVariants(fadeIn)}
@@ -70,7 +70,7 @@ export default function AboutSection({
             )}
 
             {/* Intro Card */}
-            <div className="bg-neutral-gray100 p-4 tablet:p-8 shadow-lg border border-neutral-gray200 max-w-md mx-auto">
+            <div className={`bg-neutral-gray100 p-4 tablet:p-8 shadow-lg border border-neutral-gray200 ${imageUrl ? 'max-w-md mx-auto' : ''}`}>
               <p className="text-sm mobile:text-base tablet:text-lg leading-relaxed text-neutral-gray800">
                 {content[0]}
               </p>
@@ -78,7 +78,7 @@ export default function AboutSection({
           </motion.div>
 
           <motion.div
-            className="space-y-3 tablet:space-y-6 scale-[0.90]"
+            className={`space-y-3 tablet:space-y-6 ${imageUrl ? 'scale-[0.90]' : ''}`}
             variants={getAccessibleVariants(fadeIn)}
             initial="initial"
             animate={isInView ? 'animate' : 'initial'}
@@ -105,7 +105,7 @@ export default function AboutSection({
             </div>
 
             {/* Key Stats Cards */}
-            <div className="grid grid-cols-2 gap-3 tablet:gap-4">
+            <div className={`grid grid-cols-2 gap-3 tablet:gap-4 ${imageUrl ? '' : 'tablet:grid-cols-4'}`}>
               <div className="bg-neutral-gray100 p-3 tablet:p-6 shadow-lg border border-neutral-gray200 flex flex-col items-center text-center">
                 <div className="w-10 h-10 tablet:w-12 tablet:h-12 bg-primary-black text-primary-white flex items-center justify-center mb-2 tablet:mb-3">
                   <Award className="w-5 h-5 tablet:w-6 tablet:h-6" />
