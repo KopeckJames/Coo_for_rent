@@ -83,6 +83,8 @@ export default function Home() {
       <main id="main-content">
         <HeroSection
           title={heroContent.title}
+          tagline={heroContent.tagline}
+          imageUrl={heroContent.imageUrl}
           subtitle={heroContent.subtitle}
           ctaText={heroContent.ctaText}
           onCtaClick={handleCtaClick}
@@ -91,7 +93,6 @@ export default function Home() {
         <AboutSection
           heading={aboutContent.heading}
           content={aboutContent.content}
-          imageUrl={aboutContent.imageUrl}
         />
 
         <VideoSection content={videosContent} />
